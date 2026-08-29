@@ -8,5 +8,3 @@ Engineer, researcher, part-time raconteur
 - [Pruitt Software](https://pruitt.app) - All-in-one Writing Platform For Authors
 
 
- 🌍 _“Per Aspera ad astra"_
-
